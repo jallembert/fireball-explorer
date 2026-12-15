@@ -4,7 +4,7 @@ CS 230 Final Project: Fireball Explorer
 Name:      Jordy Allembert
 Section:   2
 Dataset:   NASA Fireballs, 1988-2026 (nasa_fireballs.csv), from the CS 230 dataset list
-App URL:   ___ (fill in after deploying to Streamlit Community Cloud)
+App URL:   https://fireball-explorer-oh4mztlucu5r7cy4f49zxc.streamlit.app/
 LLM used:  Claude (Anthropic)
 References: CS 230 lectures 14 (Streamlit), 15-17 (pandas, visualization, data prep);
             pydeck documentation (https://deckgl.readthedocs.io/)
@@ -26,7 +26,7 @@ import streamlit as st
 
 DATA_FILE = "nasa_fireballs.csv"   # relative path so the app runs on any computer
 FAVORITES_FILE = "favorites.csv"  # where saved favorite fireballs are kept
-BIGGEST_DOT = 100                  # energy above this gets the same (largest) dot size
+BIGGEST_DOT = 150                  # energy above this gets the same (largest) dot size
 
 
 # ---------------------------------------------------------------------------
