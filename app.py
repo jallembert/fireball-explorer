@@ -28,6 +28,15 @@ DATA_FILE = "nasa_fireballs.csv"   # relative path so the app runs on any comput
 FAVORITES_FILE = "favorites.csv"  # where saved favorite fireballs are kept
 BIGGEST_DOT = 150                  # energy above this gets the same (largest) dot size
 
+#[DEPLOY] IDENTIFY & EXPLAIN – DATA_FILE, requirements.txt: getting the app to run on Streamlit Cloud
+# I put app.py, nasa_fireballs.csv, and requirements.txt in one GitHub repo,
+# and Streamlit Community Cloud runs the app from there. requirements.txt
+# lists the packages it has to install (streamlit, pandas, pydeck, matplotlib).
+# DATA_FILE is a relative path, so the app looks for the CSV in the project
+# folder. For example, a path like C:/Users/... would only work on my own
+# computer, but "nasa_fireballs.csv" works on the cloud too.
+# One limit is that favorites.csv is saved on the cloud server, not in my
+# GitHub repo, so saved favorites can reset when the app restarts.
 
 # ---------------------------------------------------------------------------
 # Loading and cleaning the data
